@@ -1,4 +1,4 @@
-import Navbar from './components/navbar/Navbar' ;
+import Navbar from './components/template/navbar/Navbar' ;
 import Posts from './components/Post/Posts';
 import './App.css';
 import { useState } from 'react';
@@ -16,7 +16,7 @@ function App() {
       id: 1,
       titulo: "tuacha",
       mensagem: "tuacha1000vezes",
-      imagem: null
+      imagem: "./src/assets/BillyFazendas_Baner.png"
     }
     
   ]);

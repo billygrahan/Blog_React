@@ -10,7 +10,7 @@ function Navbar(){
                 </div>
                 <button className="navbar-button">
                     <Plus />
-                    Adicionar
+                    <span>Adicionar</span>
                 </button>
             </nav>
         </header>
