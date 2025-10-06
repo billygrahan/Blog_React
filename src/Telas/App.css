@@ -1,0 +1,14 @@
+.posts-container {
+  margin: 0 auto;
+}
+
+#root {
+  position: relative;
+  min-height: 100vh;
+  margin: auto;
+}
+
+#root > div {
+  position: relative;
+  z-index: 1;
+}

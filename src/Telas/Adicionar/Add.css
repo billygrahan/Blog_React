@@ -1,0 +1,177 @@
+.add-page {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 500px;
+}
+
+.add-post-form {
+  border: 1px solid #eee;
+  background-color: rgba(0, 0, 0, 0.8);
+  border-radius: 8px;
+  padding: 20px;
+  width: 1000%;
+  max-width: 800px;
+  height: auto;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.add-post-form h1 {
+  color: white;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) and (max-width: 1343px) {
+  .add-page {
+    padding-left: 250px;
+  }
+  .add-post-form {
+    max-width: 600px;
+  }
+  label {
+    font-size: 1.2rem;
+  }
+}
+
+@media screen and (min-width: 431px) and (max-width: 768px) {
+  .add-page {
+    padding-left: 100px;
+  }
+
+  .add-post-form {
+    max-width: 450px;
+  }
+
+  label {
+    font-size: 1.1rem;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .add-page {
+    padding-left: 90px;
+  }
+  .add-post-form {
+    max-width: 300px;
+  }
+  label {
+    font-size: 1rem;
+  }
+}
+
+.add-post-form h1 {
+  font-size: 3rem;
+  margin-bottom: 8px;
+  max-width: 1000px;
+}
+
+.title-input,
+.message-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.title-input input,
+.message-input textarea {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 4px;
+  resize: vertical;
+  font-family: inherit;
+}
+
+/* File Input Styles */
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox-label input {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.file-input-container {
+  position: relative;
+  display: inline-block;
+  padding: 12px 20px;
+  background: rgba(140, 127, 145, 0.829);
+  color: rgba(10, 197, 172, 0.829);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.file-status {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #666;
+  font-style: italic;
+}
+
+.file-input-container:hover {
+  background: rgba(10, 197, 172, 0.829);
+  color: #eee;
+}
+
+.file-input{
+  position: absolute;
+  opacity: 0;
+
+}
+
+.file-status {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #666;
+  font-style: italic;
+}
+
+.file-status.has-file {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.add-post-button {
+  background: rgb(160, 160, 160);
+  border: none;
+  cursor: pointer;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 180px;
+  margin: 10px auto 0;
+}
+
+.add-post-button:hover {
+  background-color: rgba(10, 197, 172, 0.829);
+  color: white;
+}
